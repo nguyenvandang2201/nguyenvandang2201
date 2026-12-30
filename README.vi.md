@@ -1,4 +1,6 @@
-![Nguyễn Văn Đăng — AI ứng dụng và hệ thống phân tán](assets/overview.png)
+# Nguyễn Văn Đăng
+
+AI ứng dụng và hệ thống phân tán
 
 [English](https://github.com/nguyenvandang2201/nguyenvandang2201)
 

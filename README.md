@@ -1,4 +1,6 @@
-![Nguyễn Văn Đăng — Applied AI and distributed systems](assets/overview.png)
+# Nguyễn Văn Đăng
+
+Applied AI and distributed systems
 
 [Tiếng Việt](https://github.com/nguyenvandang2201/nguyenvandang2201/blob/main/README.vi.md)
 
