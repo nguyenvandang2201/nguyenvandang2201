@@ -2,19 +2,18 @@
 
 [Tiếng Việt](https://github.com/nguyenvandang2201/nguyenvandang2201/blob/main/README.vi.md)
 
-I build software that works with documents and data. Two questions run through my projects: how can a search system respect access permissions, and how can an application query records spread across several databases?
+These projects explore three decisions an AI assistant has to make: how to route a learner’s question, when a delivery claim needs human review, and which action to take next in a browser.
 
 ## Selected work
 
-**[Document RAG](https://github.com/nguyenvandang2201/document-rag-system)** · Python, NestJS, Qdrant  
-A document assistant for multiple organizations. The API sets the access scope before the Python retrieval service searches for relevant passages. [Explore the services →](https://github.com/nguyenvandang2201/document-rag-system/tree/HEAD/apps)
+### [DRA AI Tutor Research](https://github.com/nguyenvandang2201/DRA-AI-TUTOR-RESEARCH)
 
-**[Distributed course registration](https://github.com/nguyenvandang2201/distributed-course-registration)** · PostgreSQL, Node.js  
-Three campuses each keep their own database. Shared catalogs are replicated, while university-wide queries reach across campuses with `postgres_fdw`. [Explore the database design →](https://github.com/nguyenvandang2201/distributed-course-registration/tree/HEAD/db)
+How should a tutor handle a quick lookup versus a question that needs deeper reasoning? This research project evaluates routing by subject and difficulty. Explore the [dataset card](https://github.com/nguyenvandang2201/DRA-AI-TUTOR-RESEARCH/blob/main/docs/dataset_card.md) and [evaluation results](https://github.com/nguyenvandang2201/DRA-AI-TUTOR-RESEARCH/tree/main/results).
 
-**[Snake on the 8086](https://github.com/nguyenvandang2201/snake-8086-assembly)** · 16-bit x86 Assembly  
-A team project built for an 80×25 text screen. The snake collects letters in order to spell its name. The input handler, collision checks and game loop all fit in [one assembly file →](https://github.com/nguyenvandang2201/snake-8086-assembly/blob/HEAD/game_snake.asm)
+### [LogiX-VN](https://github.com/nguyenvandang2201/K5-L3A-Track3-Day28-NguyenVanDang-2A202603371-Capstone-Product)
 
-## Research
+An AI20K capstone lab for a simulated logistics company. A late-delivery claim passes through receipt reading, policy lookup and compensation checks before the system records it or asks for human approval.
 
-In [DRA AI Tutor Research](https://github.com/nguyenvandang2201/DRA-AI-TUTOR-RESEARCH), I explore how a tutor can route a learner’s question based on its subject and difficulty. The repository includes the [dataset card](https://github.com/nguyenvandang2201/DRA-AI-TUTOR-RESEARCH/blob/HEAD/docs/dataset_card.md) and [evaluation results](https://github.com/nguyenvandang2201/DRA-AI-TUTOR-RESEARCH/tree/HEAD/results).
+### [RustPilot](https://github.com/nguyenvandang2201/RustPilot-Autonomous-AI-Browser-Agent)
+
+A browser agent written in Rust. Give it a task in natural language and it operates Chrome through a CLI or web interface. Its research mode gathers evidence across sources and returns a report with citations.
